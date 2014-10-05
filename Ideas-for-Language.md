@@ -12,3 +12,4 @@ Totally up for discussion
 * [Parallel and chained assignment](http://en.wikipedia.org/wiki/Assignment_(computer_science)#Chained_Assignment)
 * [Operator overloading](http://en.wikipedia.org/wiki/Operator_overloading)
 * Comprehensions/generators
+* First class functions
