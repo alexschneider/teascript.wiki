@@ -2,6 +2,7 @@ Totally up for discussion
 
 * Transpiles to python or javascript 
 * Optionally typed
+* Strong typing
 * [Method Cascades](http://en.wikipedia.org/wiki/Method_cascading)
 * Whitespace for scope separation
 * Lexical scoping
@@ -14,3 +15,7 @@ Totally up for discussion
 * Comprehensions/generators
 * First class functions
 * Generics (if we end up doing object oriented)
+* Template strings (Probably unnecessary with string interpolation). 
+* Tuples
+* Anonymous functions
+
