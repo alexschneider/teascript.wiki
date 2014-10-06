@@ -13,3 +13,4 @@ Totally up for discussion
 * [Operator overloading](http://en.wikipedia.org/wiki/Operator_overloading)
 * Comprehensions/generators
 * First class functions
+* Generics (if we end up doing object oriented)
