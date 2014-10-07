@@ -12,10 +12,14 @@ Totally up for discussion
 * String formatting
 * [Parallel and chained assignment](http://en.wikipedia.org/wiki/Assignment_(computer_science)#Chained_Assignment)
 * [Operator overloading](http://en.wikipedia.org/wiki/Operator_overloading)
-* Comprehensions/generators
+* Comprehensions/generators - lazy generated, if possible
 * First class functions
 * Generics (if we end up doing object oriented)
 * Template strings (Probably unnecessary with string interpolation). 
 * Tuples
 * Anonymous functions
+* Sane error handling, especially for async code - Up for discussion. Ideas:
+  * I like how dart does it by having [error handling in futures](https://www.dartlang.org/articles/futures-and-error-handling/). Essentially there's a separate callback that gets called if an exception gets thrown. 
+  * I've heard good things about how [Go supports error handling](http://blog.golang.org/error-handling-and-go). I'm not quite sure how that works with async code. 
+* Infinite lists (lazy generated, of course). 
 
