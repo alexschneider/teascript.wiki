@@ -22,4 +22,5 @@ Totally up for discussion
   * I like how dart does it by having [error handling in futures](https://www.dartlang.org/articles/futures-and-error-handling/). Essentially there's a separate callback that gets called if an exception gets thrown. 
   * I've heard good things about how [Go supports error handling](http://blog.golang.org/error-handling-and-go). I'm not quite sure how that works with async code. 
 * Infinite lists (lazy generated, of course). 
+* has significant newlines -- handle logical lines in a similar way as python (can escape logical newline)
 
