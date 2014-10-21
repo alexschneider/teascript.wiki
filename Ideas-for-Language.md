@@ -25,3 +25,4 @@ Totally up for discussion
 * has significant newlines -- handle logical lines in a similar way as python (can escape logical newline)
 * Syntactic sugar for asynchronous code - see [futures/promises](http://en.wikipedia.org/wiki/Futures_and_promises). 
 * Explicit statement to alter global variables (like Python or Ruby) ? 
+* Don't allow for redeclaration ?
