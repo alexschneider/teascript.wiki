@@ -23,4 +23,5 @@ Totally up for discussion
   * I've heard good things about how [Go supports error handling](http://blog.golang.org/error-handling-and-go). I'm not quite sure how that works with async code. 
 * Infinite lists (lazy generated, of course). 
 * has significant newlines -- handle logical lines in a similar way as python (can escape logical newline)
+* Syntactic sugar for asynchronous code. 
 
