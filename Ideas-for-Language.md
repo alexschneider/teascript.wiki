@@ -5,7 +5,7 @@ Totally up for discussion
 * Strong typing
 * [Method Cascades](http://en.wikipedia.org/wiki/Method_cascading)
 * Whitespace for scope separation
-* Lexical scoping
+* Lexical (static) scoping
 * Expressive compiler - catch errors at compile time. 
 * No warnings
 * [String interpolation](http://en.wikipedia.org/wiki/String_interpolation)
