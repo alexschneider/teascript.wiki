@@ -26,3 +26,4 @@ Totally up for discussion
 * Syntactic sugar for asynchronous code - see [futures/promises](http://en.wikipedia.org/wiki/Futures_and_promises). 
 * Explicit statement to alter global variables (like Python or Ruby) ? 
 * Don't allow for redeclaration ?
+* Have precedence/associativity/defined order like Java? pro: no ambiguity in when operands are evaluated; con: less compiler flexibility for multi-core processing
