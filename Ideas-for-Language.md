@@ -12,6 +12,7 @@ Totally up for discussion
 * String formatting
 * [Parallel and chained assignment](http://en.wikipedia.org/wiki/Assignment_(computer_science)#Chained_Assignment)
 * [Operator overloading](http://en.wikipedia.org/wiki/Operator_overloading)
+  * Reverse polish notation?
 * Comprehensions/generators - lazy generated, if possible
 * First class functions
 * Generics (if we end up doing object oriented)
