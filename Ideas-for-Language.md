@@ -14,6 +14,7 @@ Totally up for discussion
 * [Operator overloading](http://en.wikipedia.org/wiki/Operator_overloading)
   * Reverse polish notation?
 * Comprehensions/generators - lazy generated, if possible
+* TIMES FOR TOAL
 * First class functions
 * Generics (if we end up doing object oriented)
 * Template strings (Probably unnecessary with string interpolation). 
