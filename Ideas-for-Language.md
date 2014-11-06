@@ -38,6 +38,6 @@ do 5*:
    <code>
 end
 ```
-* For loop syntax: I like how bash/ada does it: `for 0..10`, or if we want a step that's not "1": `for 0..10..2`. 
-  * Also, support for a function/lambda to calculate the next number in the iteration.
+* For loop syntax: I like how bash/ada does it: `for 0..10:`, or if we want a step that's not "1": `for 0..10..2:`. 
+  * Also, support for a function/lambda to calculate the next number in the iteration - `for 0..10..x => x^2:`
 * loop through a collection without concern of the index
