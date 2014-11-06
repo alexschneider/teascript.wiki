@@ -42,3 +42,4 @@ end
   * Also, support for a function/lambda to calculate the next number in the iteration - `for 0..10..x => x^2:`
 * loop through a collection without concern of the index
   * Also, key/value looping for hashmaps. 
+  * Enumerate (similar to python) to get index if you want when looping
