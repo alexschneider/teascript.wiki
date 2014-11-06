@@ -31,3 +31,4 @@ Totally up for discussion
 * Have precedence/associativity/defined order like Java? pro: no ambiguity in when operands are evaluated; con: less compiler flexibility for multi-core processing
   * Alex note: I seriously doubt we'll get to a point next semester where we'll be worried about muti-core processing. I do like the idea of less ambiguity - that's one of my goal for this language. 
 * lazy evaluation? pro: infinite lists; con: expensive/complicated to delay evaluation
+* TIMES FOR TOAL
