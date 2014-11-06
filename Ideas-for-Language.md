@@ -32,4 +32,11 @@ Totally up for discussion
   * Alex note: I seriously doubt we'll get to a point next semester where we'll be worried about muti-core processing. I do like the idea of less ambiguity - that's one of my goal for this language. 
 * lazy evaluation? pro: infinite lists; con: expensive/complicated to delay evaluation
 * TIMES FOR TOAL
+  * Syntax idea:
+```
+do 5*:
+   <code>
+end
+```
+* For loop syntax: I like how bash/ada does it: `for 0..10`, or if we want a step that's not "1": `for 0..10..2`. 
 * loop through a collection without concern of the index
