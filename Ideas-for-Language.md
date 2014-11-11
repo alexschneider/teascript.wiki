@@ -44,3 +44,8 @@ end
   * Also, key/value looping for hashmaps. 
   * Enumerate (similar to python) to get index if you want when looping
 * Sane way of reading from stdin/files
+* Loop control flow:
+  * Can we change the loop variable?
+    * Alex: I vote no
+  * Breaks?
+    * Alex: I vote yes, but I'm willing to be convinced otherwise. 
