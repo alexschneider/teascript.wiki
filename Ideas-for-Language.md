@@ -54,4 +54,12 @@ end
   * Automatic conversion between short/int/long/BigNum
 * Iterators:
   * Implicit - use sequences like python
+* Collections built in by default.
+  * Lists (we're calling them lists dang it! How else will we get extra points from Toal?)
+  * Sets/Multisets
+  * Stacks
+  * Maps/Ordered Maps/Multimaps
+  * Deque/Priority Deque
+  * Tree
+  * n dimensional list (If we can easily do this with Lists, that'd be cool, otherwise separate data type).
 
