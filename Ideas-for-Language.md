@@ -4,7 +4,7 @@ Totally up for discussion
 * Optionally typed
 * Strong typing
 * [Method Cascades](http://en.wikipedia.org/wiki/Method_cascading)
-* Whitespace for scope separation
+* Keywords (`begin` or `<control flow keyword>` for beginning, `end` for end) for scope separation
 * Lexical (static) scoping
 * Expressive compiler - catch errors at compile time. 
 * No warnings
