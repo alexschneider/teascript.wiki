@@ -48,4 +48,9 @@ end
   * Can we change the loop variable?
     * Alex: I vote no
   * Breaks?
-    * Alex: I vote yes, but I'm willing to be convinced otherwise. 
+    * Alex: I vote yes, but I'm willing to be convinced otherwise.
+
+* Numbers:
+  * Arbitrary precision decimals
+  * Automatic conversion between short/int/long/BigNum
+
