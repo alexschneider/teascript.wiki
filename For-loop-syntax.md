@@ -5,7 +5,7 @@ for x in 0..5:
 end
 
 // x = 0, 2, 4
-for x in 0..5..2:
+for x in 0..5 by 2:
   out(x)
 end
 
