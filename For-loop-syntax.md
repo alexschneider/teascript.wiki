@@ -25,6 +25,7 @@ end
 
 // Do something a number of times without keeping track of indexes
 // output: "teascript rules!\nteascript rules!\nteascript rules!\nteascript rules!\nteascript rules!\n"
+// We could also think of other keywords to use instead of do to reduce confusion, like repeat
 do 5*:
   out('teascript rules!')
 end
