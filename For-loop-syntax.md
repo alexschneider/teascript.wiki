@@ -17,7 +17,7 @@ for x in [0, 1, 2, 3, 4, 5]:
 end
 
 // for each loop keeping track of count (see python's enumerate)
-// for x in count(<iterable>):
+// for x in index(<iterable>):
 // x = (0, 't'), (1, 'e'), (2, 'a')
 for x in index(['t', 'e', 'a']):
   out(x)
