@@ -29,4 +29,24 @@ Usage suggestions:
 has_trait(<trait>, <object>) # we could switch around trait and object
 ```
 
+We probably want to come up with some immutable map syntax that can be used to represent an object.
+
+This should have ability to access variables and functions inside an object like properties rather than using the traditional `["<identifier>"]` selector. Something like:
+
+```
+x := obj {
+  # map declaration here
+}
+```
+
+Which can be accessed by
+
+```
+# x.<property>
+x.foo(bar)
+x.bar
+```
+
+but either immutable or some very limited mutability (I.E. can only change properties, not assign them)
+
 Anything you like/don't like/would change?
