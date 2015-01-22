@@ -34,4 +34,5 @@ void f() {
 - Primitive: int, float, string, boolean, lists (mutable), tuple (immutable), dictionary, set, none
 - Builtin: tree
 - Arbitrary precision IFF we can use libraries
+- Ordered Iterables support slicing, unordered iterables(for sets) do not.
  
