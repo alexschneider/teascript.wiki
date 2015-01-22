@@ -1,0 +1,1 @@
+http://rzrsharp.net/2011/06/21/classes-in-coffeescript.html 
