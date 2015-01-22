@@ -1,3 +1,6 @@
+##Don't do it at all
+Probably the easiest solution - use maps to act like objects and leave it at that. Have a couple of defined methods an object must implement to be iterable, etc. 
+
 ##How CoffeeScript does it:
 http://rzrsharp.net/2011/06/21/classes-in-coffeescript.html 
 
@@ -26,4 +29,4 @@ Usage suggestions:
 has_trait(<trait>, <object>) # we could switch around trait and object
 ```
 
-Anything you like/don't like/would chage?
+Anything you like/don't like/would change?
