@@ -34,9 +34,16 @@ We probably want to come up with some immutable map syntax that can be used to r
 This should have ability to access variables and functions inside an object like properties rather than using the traditional `["<identifier>"]` selector. Something like:
 
 ```
-x := obj {
-  # map declaration here
-}
+# Behaves like a class
+Circle := type:
+    init := () ->
+        # constructor code goes here
+    get_area := () ->
+        # function code goes here
+end
+
+# instantiation implicity calls 'init'
+circle := new Circle()
 ```
 
 Which can be accessed by
