@@ -6,24 +6,27 @@ http://rzrsharp.net/2011/06/21/classes-in-coffeescript.html
 
 ##Traits (methods or properties that an object must implement to be considered valid):
 Suggestions/edits welcome
-
 Syntax example:
 ```
 iterable := trait:
-  next()
-  has_next() bool # has_next takes no arguments and returns a boolean
+  next # Raw words
+  func has_next # other keywords: prop for property (variables), 
 end
 
 ordered_iterable := trait:
-  infuse iterable # This trait has all aspects of an iterable too
-  current_index() int
+  include iterable # other keywords: import, like, is, #<keyword> - primitive form of inheritance 
+  has <index> # set of all properties or functions an object has
 end
 ```
 
 Usage suggestions:
 ```
 [1, 2, 3] is iterable # returns true
+[1, 2, 3] acts_like iterable # returns true
 <1, 2, 3> is ordered_iterable # returns false
+
+# Also, we could have a built in function:
+has_trait(<trait>, <object>) # we could switch around trait and object
 ```
 
 We probably want to come up with some immutable map syntax that can be used to represent an object.
@@ -31,7 +34,9 @@ We probably want to come up with some immutable map syntax that can be used to r
 This should have ability to access variables and functions inside an object like properties rather than using the traditional `["<identifier>"]` selector. Something like:
 
 ```
-# Rachel, please fill this in
+x := obj {
+  # map declaration here
+}
 ```
 
 Which can be accessed by
