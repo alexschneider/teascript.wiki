@@ -35,4 +35,5 @@ void f() {
 - Builtin: tree
 - Arbitrary precision IFF we can use libraries
 - Ordered Iterables support slicing, unordered iterables(for sets) do not.
+- Dot notation is used for objects, while [] are used for maps.
  
