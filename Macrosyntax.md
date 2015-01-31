@@ -10,10 +10,11 @@ Stmt = 'while' Exp ':' (newLine Block 'end' | Exp newLine)
 
 Exp = id|TupLit ':' (Type)? '=' Exp
       | id|TupLit '=' Exp
-      | Exp0
+      | ConditionalExp
 
 ConditionalExp = Exp 'if' Exp ('else' Exp)?
                | 'if' Exp ':' newLine Block ('else if' Exp ':' newLine Block)* ('else:' newLine Block 'end')?
+               | Exp0
 Exp0      =  Exp1 ('or' Exp1)*
 Exp1      =  Exp2 ('and' Exp2)*
 Exp2      =  Exp3 (relop Exp3)?
