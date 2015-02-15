@@ -11,7 +11,7 @@ Exp     ::= VarDeclaration
         | Class
         | Function
 
-VarDeclaration ::= (id|TupLit) ':' Type? '::=' Exp
+VarDeclaration ::= (id|TupLit) ':' Type? '=' Exp
 
 ConditionalExp ::= Exp0 ('if' Exp ('else' Exp)?)?
                | 'if' Exp ':' newline Block ('else if' Exp ':' newline Block)* ('else:' newline Block 'end')?
