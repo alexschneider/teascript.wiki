@@ -11,6 +11,7 @@ Exp     ::= VarDeclaration
         | Class
         | Function
         | VarAssignment
+        | Exp0
 
 VarDeclaration ::= (id|TupLit) ':' Type? '=' Exp
 VarAssignment  ::= (id|TupLit) '=' Exp
