@@ -10,8 +10,10 @@ Exp     ::= VarDeclaration
         | ConditionalExp
         | Class
         | Function
+        | VarAssignment
 
 VarDeclaration ::= (id|TupLit) ':' Type? '=' Exp
+VarAssignment  ::= (id|TupLit) '=' Exp
 
 ConditionalExp ::= Exp0 ('if' Exp ('else' Exp)?)?
                | 'if' Exp ':' newline Block ('else if' Exp ':' newline Block)* ('else:' newline Block 'end')?
